@@ -131,14 +131,14 @@ public class App {
                     <div class="container">
 
                         <div class="card">
-                            <h3>Ver Lista de Animais</h3>
-                            <p>Consultar lista completa</p>
+                            <h3>Ver Lista de Animal</h3>
+                            <p>Consultar a lista completa</p>
                             <a href="/animaislista">Abrir</a>
                         </div>
 
                         <div class="card">
                             <h3>Inserir/Criar Animal</h3>
-                            <p>Adicionar novo registo</p>
+                            <p>Adicionar novo registro</p>
                             <a href="/animaisnovo">Criar</a>
                         </div>
 
